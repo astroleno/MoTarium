@@ -1,4 +1,14 @@
-import { Astronomy, Body, Observer, EclipticCoordinates, EquatorialCoordinates } from 'astronomy-engine';
+import { 
+  Body, 
+  Observer, 
+  EclipticCoordinates, 
+  EquatorialCoordinates,
+  SunPosition,
+  GeoVector,
+  Equator,
+  MakeTime,
+  EclipticGeoMoon
+} from 'astronomy-engine';
 
 export interface BirthInfo {
   datetime: Date;
@@ -39,21 +49,31 @@ export class AstronomyCalculator {
     ];
 
     for (const planet of planets) {
-      const ecliptic = Astronomy.EclipticLongitude(planet, datetime);
-      const equatorial = Astronomy.Equator(planet, datetime, this.observer, true, true);
+      const astroTime = MakeTime(datetime);
+      
+      // Get ecliptic coordinates properly for each body
+      let ecliptic: EclipticCoordinates;
+      if (planet === Body.Sun) {
+        ecliptic = SunPosition(astroTime);
+      } else if (planet === Body.Moon) {
+        ecliptic = EclipticGeoMoon(astroTime);
+      } else {
+        // For other planets, convert geocentric vector to ecliptic coordinates
+        const geoVector = GeoVector(planet, astroTime, true);
+        // Convert cartesian coordinates to ecliptic longitude/latitude
+        const lon = Math.atan2(geoVector.y, geoVector.x) * 180 / Math.PI;
+        const lat = Math.atan2(geoVector.z, Math.sqrt(geoVector.x * geoVector.x + geoVector.y * geoVector.y)) * 180 / Math.PI;
+        const dist = Math.sqrt(geoVector.x * geoVector.x + geoVector.y * geoVector.y + geoVector.z * geoVector.z);
+        ecliptic = { elon: lon, elat: lat, dist: dist };
+      }
+      
+      const equatorial = Equator(planet, astroTime, this.observer, true, true);
       
       positions.push({
-        name: Body[planet].toLowerCase(),
-        ecliptic: {
-          lat: ecliptic.lat,
-          lon: ecliptic.lon
-        },
-        equatorial: {
-          ra: equatorial.ra,
-          dec: equatorial.dec,
-          dist: equatorial.dist
-        },
-        constellation: this.getConstellation(ecliptic.lon),
+        name: planet.toLowerCase(),
+        ecliptic: ecliptic,
+        equatorial: equatorial,
+        constellation: this.getConstellation(ecliptic.elon),
         mansion: this.getMansion(equatorial.ra, equatorial.dec)
       });
     }
@@ -77,7 +97,7 @@ export class AstronomyCalculator {
   /**
    * 根据赤经赤纬确定二十八星宿
    */
-  private getMansion(ra: number, dec: number): string {
+  private getMansion(ra: number, _dec: number): string {
     // 简化实现，实际需要更复杂的算法
     // 这里返回基于赤经的近似映射
     const mansions = [
@@ -94,7 +114,7 @@ export class AstronomyCalculator {
   /**
    * 计算小行星位置（基础实现）
    */
-  calculateAsteroidPositions(datetime: Date): CelestialPosition[] {
+  calculateAsteroidPositions(_datetime: Date): CelestialPosition[] {
     // 这里需要集成ephemeris库或自定义轨道计算
     // 暂时返回空数组，后续实现
     return [];

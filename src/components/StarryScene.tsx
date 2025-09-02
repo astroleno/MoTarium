@@ -1,6 +1,6 @@
 import React, { useRef, useEffect, useState } from 'react';
 import * as THREE from 'three';
-import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { AstronomyCalculator, BirthInfo, CelestialPosition } from '../core/astronomy/calculator';
 import { CoordinateConverter } from '../core/astronomy/coordinates';
 import { CelestialMaterials } from '../core/three/materials';
@@ -220,8 +220,8 @@ export const StarryScene: React.FC<StarrySceneProps> = ({
       // 转换坐标
       const coords = viewMode === 'ecliptic' 
         ? CoordinateConverter.eclipticToThreeJS({
-            longitude: position.ecliptic.lon,
-            latitude: position.ecliptic.lat,
+            longitude: position.ecliptic.elon,
+            latitude: position.ecliptic.elat,
             distance: position.equatorial.dist || 1
           })
         : CoordinateConverter.equatorialToThreeJS({
