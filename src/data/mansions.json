@@ -1,0 +1,364 @@
+{
+  "eastAzureDragon": {
+    "name": "东方青龙",
+    "color": "#00ff88",
+    "mansions": [
+      {
+        "name": "角",
+        "meaning": "角宿",
+        "brightStar": {
+          "name": "Spica",
+          "hipNumber": 65474,
+          "ra": 13.4197,
+          "dec": -11.1614,
+          "magnitude": 1.04,
+          "spectralClass": "B1III-IV"
+        },
+        "stars": [
+          { "hip": 65474, "ra": 13.4197, "dec": -11.1614, "mag": 1.04 },
+          { "hip": 64238, "ra": 13.1599, "dec": -18.1408, "mag": 4.0 }
+        ]
+      },
+      {
+        "name": "亢",
+        "meaning": "亢宿",
+        "brightStar": {
+          "name": "Kappa Virginis",
+          "hipNumber": 64394,
+          "ra": 13.2022,
+          "dec": -10.2734,
+          "magnitude": 4.18
+        },
+        "stars": [
+          { "hip": 64394, "ra": 13.2022, "dec": -10.2734, "mag": 4.18 },
+          { "hip": 63608, "ra": 13.0364, "dec": -5.5389, "mag": 4.8 }
+        ]
+      },
+      {
+        "name": "氐",
+        "meaning": "氐宿",
+        "brightStar": {
+          "name": "Alpha Librae",
+          "hipNumber": 72622,
+          "ra": 14.8479, 
+          "dec": -16.0417,
+          "magnitude": 2.75
+        },
+        "stars": [
+          { "hip": 72622, "ra": 14.8479, "dec": -16.0417, "mag": 2.75 },
+          { "hip": 73714, "ra": 15.0353, "dec": -25.2819, "mag": 3.29 }
+        ]
+      },
+      {
+        "name": "房",
+        "meaning": "房宿", 
+        "brightStar": {
+          "name": "Pi Scorpii",
+          "hipNumber": 78820,
+          "ra": 16.0958,
+          "dec": -26.1139,
+          "magnitude": 2.89
+        },
+        "stars": [
+          { "hip": 78820, "ra": 16.0958, "dec": -26.1139, "mag": 2.89 },
+          { "hip": 78104, "ra": 15.9796, "dec": -26.2956, "mag": 3.88 }
+        ]
+      },
+      {
+        "name": "心",
+        "meaning": "心宿",
+        "brightStar": {
+          "name": "Antares",
+          "hipNumber": 80763,
+          "ra": 16.4901,
+          "dec": -26.4320,
+          "magnitude": 0.96,
+          "spectralClass": "M1.5Iab-Ib"
+        },
+        "stars": [
+          { "hip": 80763, "ra": 16.4901, "dec": -26.4320, "mag": 0.96 },
+          { "hip": 80112, "ra": 16.3540, "dec": -28.2161, "mag": 4.01 }
+        ]
+      },
+      {
+        "name": "尾",
+        "meaning": "尾宿",
+        "brightStar": {
+          "name": "Lambda Scorpii",
+          "hipNumber": 82729,
+          "ra": 16.8960,
+          "dec": -37.1043,
+          "magnitude": 1.63
+        },
+        "stars": [
+          { "hip": 82729, "ra": 16.8960, "dec": -37.1043, "mag": 1.63 },
+          { "hip": 82396, "ra": 16.8362, "dec": -34.2931, "mag": 2.32 }
+        ]
+      },
+      {
+        "name": "箕",
+        "meaning": "箕宿",
+        "brightStar": {
+          "name": "Gamma Sagittarii",
+          "hipNumber": 90185,
+          "ra": 18.4059,
+          "dec": -30.4244,
+          "magnitude": 2.98
+        },
+        "stars": [
+          { "hip": 90185, "ra": 18.4059, "dec": -30.4244, "mag": 2.98 },
+          { "hip": 89931, "ra": 18.3492, "dec": -29.8281, "mag": 3.97 }
+        ]
+      }
+    ]
+  },
+  "northBlackTortoise": {
+    "name": "北方玄武",
+    "color": "#000088",
+    "mansions": [
+      {
+        "name": "斗",
+        "meaning": "斗宿",
+        "brightStar": {
+          "name": "Phi Sagittarii",
+          "hipNumber": 92855,
+          "ra": 18.9085,
+          "dec": -27.0402,
+          "magnitude": 3.17
+        }
+      },
+      {
+        "name": "牛",
+        "meaning": "牛宿",
+        "brightStar": {
+          "name": "Beta Capricorni",
+          "hipNumber": 100345,
+          "ra": 20.3502,
+          "dec": -14.7811,
+          "magnitude": 3.08
+        }
+      },
+      {
+        "name": "女",
+        "meaning": "女宿",
+        "brightStar": {
+          "name": "Epsilon Aquarii",
+          "hipNumber": 106278,
+          "ra": 21.5243,
+          "dec": -9.4956,
+          "magnitude": 3.77
+        }
+      },
+      {
+        "name": "虚",
+        "meaning": "虚宿",
+        "brightStar": {
+          "name": "Beta Aquarii",
+          "hipNumber": 109074,
+          "ra": 22.0966,
+          "dec": -5.5711,
+          "magnitude": 2.91
+        }
+      },
+      {
+        "name": "危",
+        "meaning": "危宿",
+        "brightStar": {
+          "name": "Alpha Aquarii",
+          "hipNumber": 109074,
+          "ra": 22.0966,
+          "dec": -0.3199,
+          "magnitude": 2.96
+        }
+      },
+      {
+        "name": "室",
+        "meaning": "室宿",
+        "brightStar": {
+          "name": "Alpha Pegasi",
+          "hipNumber": 113881,
+          "ra": 23.0794,
+          "dec": 15.2053,
+          "magnitude": 2.49
+        }
+      },
+      {
+        "name": "壁",
+        "meaning": "壁宿",
+        "brightStar": {
+          "name": "Gamma Pegasi",
+          "hipNumber": 1067,
+          "ra": 0.2208,
+          "dec": 15.1836,
+          "magnitude": 2.83
+        }
+      }
+    ]
+  },
+  "westWhiteTiger": {
+    "name": "西方白虎",
+    "color": "#ffffff",
+    "mansions": [
+      {
+        "name": "奎",
+        "meaning": "奎宿",
+        "brightStar": {
+          "name": "Beta Andromedae",
+          "hipNumber": 6860,
+          "ra": 1.4726,
+          "dec": 35.6206,
+          "magnitude": 2.06
+        }
+      },
+      {
+        "name": "娄",
+        "meaning": "娄宿", 
+        "brightStar": {
+          "name": "Beta Arietis",
+          "hipNumber": 8903,
+          "ra": 1.9109,
+          "dec": 20.8081,
+          "magnitude": 2.64
+        }
+      },
+      {
+        "name": "胃",
+        "meaning": "胃宿",
+        "brightStar": {
+          "name": "35 Arietis",
+          "hipNumber": 11636,
+          "ra": 2.4968,
+          "dec": 27.2603,
+          "magnitude": 4.64
+        }
+      },
+      {
+        "name": "昴",
+        "meaning": "昴宿",
+        "brightStar": {
+          "name": "Eta Tauri",
+          "hipNumber": 17702,
+          "ra": 3.7906,
+          "dec": 24.1048,
+          "magnitude": 2.87
+        }
+      },
+      {
+        "name": "毕",
+        "meaning": "毕宿",
+        "brightStar": {
+          "name": "Aldebaran",
+          "hipNumber": 21421,
+          "ra": 4.5987,
+          "dec": 16.5093,
+          "magnitude": 0.85
+        }
+      },
+      {
+        "name": "觜",
+        "meaning": "觜宿",
+        "brightStar": {
+          "name": "Lambda Orionis",
+          "hipNumber": 26207,
+          "ra": 5.5950,
+          "dec": 9.9342,
+          "magnitude": 3.39
+        }
+      },
+      {
+        "name": "参",
+        "meaning": "参宿",
+        "brightStar": {
+          "name": "Betelgeuse",
+          "hipNumber": 27989,
+          "ra": 5.9195,
+          "dec": 7.4069,
+          "magnitude": 0.50
+        }
+      }
+    ]
+  },
+  "southVermilionBird": {
+    "name": "南方朱雀",
+    "color": "#ff4444",
+    "mansions": [
+      {
+        "name": "井",
+        "meaning": "井宿",
+        "brightStar": {
+          "name": "Mu Geminorum",
+          "hipNumber": 31681,
+          "ra": 6.6231,
+          "dec": 22.5137,
+          "magnitude": 2.88
+        }
+      },
+      {
+        "name": "鬼",
+        "meaning": "鬼宿",
+        "brightStar": {
+          "name": "Theta Cancri",
+          "hipNumber": 42806,
+          "ra": 8.7296,
+          "dec": 18.1543,
+          "magnitude": 5.33
+        }
+      },
+      {
+        "name": "柳",
+        "meaning": "柳宿",
+        "brightStar": {
+          "name": "Delta Hydrae",
+          "hipNumber": 43813,
+          "ra": 8.9227,
+          "dec": 5.9456,
+          "magnitude": 4.16
+        }
+      },
+      {
+        "name": "星",
+        "meaning": "星宿",
+        "brightStar": {
+          "name": "Alpha Hydrae",
+          "hipNumber": 46390,
+          "ra": 9.4597,
+          "dec": -8.6586,
+          "magnitude": 1.98
+        }
+      },
+      {
+        "name": "张",
+        "meaning": "张宿",
+        "brightStar": {
+          "name": "Upsilon1 Hydrae",
+          "hipNumber": 54682,
+          "ra": 11.2058,
+          "dec": -31.8573,
+          "magnitude": 4.11
+        }
+      },
+      {
+        "name": "翼",
+        "meaning": "翼宿",
+        "brightStar": {
+          "name": "Alpha Crateris",
+          "hipNumber": 53740,
+          "ra": 10.9996,
+          "dec": -18.2988,
+          "magnitude": 4.07
+        }
+      },
+      {
+        "name": "轸",
+        "meaning": "轸宿",
+        "brightStar": {
+          "name": "Gamma Corvi",
+          "hipNumber": 61359,
+          "ra": 12.5639,
+          "dec": -17.5419,
+          "magnitude": 2.59
+        }
+      }
+    ]
+  }
+}
